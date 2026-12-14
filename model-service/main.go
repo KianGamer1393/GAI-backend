@@ -27,6 +27,6 @@ func generateHandler(w http.ResponseWriter, r *http.Request) {
 
 func main() {
 	http.HandleFunc("/generate", generateHandler)
-	log.Println("model service on :8080")
-	log.Fatal(http.ListenAndServe(":8080", nil))
+	log.Println("model service on 127.0.0.1:8081")
+	log.Fatal(http.ListenAndServe("127.0.0.1:8081", nil))
 }
