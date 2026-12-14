@@ -2,6 +2,7 @@
 FROM golang:1.22-alpine AS builder
 WORKDIR /app
 COPY model-service/ .
+RUN go mod init gdi-space
 RUN go build -o /app/model-service .
 
 # مرحله ۲: ایمیج نهایی با PHP + Apache
