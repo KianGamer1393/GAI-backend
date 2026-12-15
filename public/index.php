@@ -1,2 +1,1 @@
-<?php
-echo "BACKEND_OK";
+<?php echo "BACKEND_OK";
