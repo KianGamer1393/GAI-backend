@@ -33,7 +33,7 @@ if ($row && ($now - $row['last_used']) < $fourHours) {
 
 $db->prepare("INSERT OR REPLACE INTO usage_log (ip, last_used) VALUES (?, ?)")->execute([$ip, $now]);
 
-$ch = curl_init('http://localhost:8080/generate');
+$ch = curl_init('http://127.0.0.1:8081/generate');
 curl_setopt_array($ch, [
     CURLOPT_POST => true,
     CURLOPT_POSTFIELDS => json_encode(['prompt' => $prompt]),
