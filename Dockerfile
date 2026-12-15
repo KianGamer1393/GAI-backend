@@ -2,7 +2,7 @@
 FROM golang:1.22-alpine AS builder
 WORKDIR /app
 COPY model-service/ .
-RUN go mod init gdi-space && go build -o /app/model-service .
+RUN go build -o /app/model-service .
 
 # مرحله ۲: PHP + Apache روی پورت 8080
 FROM php:8.3-apache
